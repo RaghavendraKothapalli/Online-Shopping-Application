@@ -11,3 +11,9 @@ To develop a user-friendly online shopping platform where customers can browse p
 3. Shopping Cart
 4. Payment Gateway Integration
 5. Order Tracking and History
+
+## User Registration Module
+- Email and password sign-up
+- Email verification with OTP
+- Profile creation
+- Password reset
