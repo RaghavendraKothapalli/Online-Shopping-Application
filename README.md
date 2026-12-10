@@ -1,6 +1,6 @@
 # Online-Shopping-Application
 
-An online shopping application to manage e-commerce operations.
+An online shopping application to manage e-commerce operations. The project is managed using GitHub issues, milestones and pull requests.
 
 ## Objective
 To develop a user-friendly online shopping platform where customers can browse products, place orders, and make secure payments.
